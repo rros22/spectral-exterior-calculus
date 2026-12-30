@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it together with the paper of Berry and Giannakis, who introduced the method."
+type: software
+title: "Spectral exterior calculus in Python"
+abstract: "An independent implementation of the spectral exterior calculus of Berry and Giannakis."
+authors:
+  - family-names: Ros
+    given-names: Ramon
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/rros22/spectral-exterior-calculus"
+references:
+  - type: article
+    title: "Spectral exterior calculus"
+    authors:
+      - family-names: Berry
+        given-names: Tyrus
+      - family-names: Giannakis
+        given-names: Dimitrios
+    journal: "Communications on Pure and Applied Mathematics"
+    year: 2020
+    notes: "arXiv:1802.01209"
